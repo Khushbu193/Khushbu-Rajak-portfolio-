@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Khushbu Rajak — Computer Science Engineering student, learner and aspiring technology professional.">
+<title>Khushbu Rajak | Personal Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--text:#eef2ff;--muted:#aab5d0;--accent:#8b9cff;--accent2:#54e0c7;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#202b55 0,transparent 34%),var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:800;letter-spacing:.5px}.logo span{color:var(--accent2)}
+.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+.links a:hover{color:var(--accent2)}
+.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:40px;align-items:center}
+.tag{display:inline-block;border:1px solid rgba(84,224,199,.35);color:var(--accent2);padding:6px 13px;border-radius:30px;font-size:.82rem}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.08;margin:18px 0}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:11px 18px;border-radius:12px;background:linear-gradient(110deg,var(--accent),#b6a2ff);color:#10162b;font-weight:750}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+.profile-card{background:linear-gradient(145deg,rgba(139,156,255,.18),rgba(84,224,199,.08));border:1px solid var(--line);border-radius:26px;padding:28px;text-align:center}
+.avatar{width:126px;height:126px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0b1020;font-size:2.5rem;font-weight:900}
+.profile-card h2{margin:6px 0}.profile-card p{color:var(--muted);margin:0}
+section{padding:54px 0}
+.section-title{font-size:2rem;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:rgba(18,26,48,.88);border:1px solid var(--line);border-radius:18px;padding:23px}
+.card h3{margin:0 0 9px;color:#dce3ff}.card p,.card li{color:var(--muted)}
+.card ul{padding-left:20px;margin-bottom:0}
+.skills{display:flex;gap:10px;flex-wrap:wrap}
+.skill{padding:8px 13px;border:1px solid var(--line);background:var(--panel);border-radius:30px;color:#dce3ff}
+.project{min-height:180px}
+.label{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:var(--accent2);font-weight:800}
+.timeline{border-left:2px solid var(--accent);padding-left:20px;margin-left:8px}
+.timeline .card{margin-bottom:15px}
+.contact{text-align:center;background:linear-gradient(135deg,rgba(139,156,255,.13),rgba(84,224,199,.08));border:1px solid var(--line);border-radius:24px;padding:38px 20px}
+footer{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);text-align:center;font-size:.9rem}
+.small{font-size:.88rem;color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid{grid-template-columns:1fr}.links{gap:11px;font-size:.8rem}nav{align-items:flex-start;padding:15px 0;flex-direction:column}.profile-card{max-width:430px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">KR<span>.</span></a>
+<div class="links">
+<a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div>
+</nav></div></header>
+
+<main class="wrap">
+<section class="hero" id="home">
+<div>
+<span class="tag">CSE Student · Lifelong Learner</span>
+<h1>Hello, I'm<br><em>Khushbu Rajak.</em></h1>
+<p class="lead">I am a first-year Computer Science and Engineering student who enjoys learning technology, building creative ideas and improving problem-solving and communication skills. I am exploring programming, design and digital tools to turn ideas into useful projects.</p>
+<div class="actions">
+<a class="btn" href="#projects">Explore My Work ↓</a>
+<a class="btn secondary" href="#contact">Get in Touch</a>
+</div>
+</div>
+<div class="profile-card">
+<div class="avatar">KR</div>
+<h2>Khushbu Rajak</h2>
+<p>Computer Science & Engineering</p>
+<p>Bhopal, Madhya Pradesh, India</p>
+<p class="small" style="margin-top:16px">Curious mind. Consistent learner. Future builder.</p>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2><p class="sub">A little introduction</p>
+<div class="card"><p>I am pursuing a B.Tech in Computer Science and Engineering at Bansal Institute of Research and Technology, Bhopal. As a first-year student, I am building a strong foundation in programming and computer fundamentals while developing creativity, teamwork and communication. I believe in learning by doing, staying open to new opportunities and improving through every experience.</p></div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2><p class="sub">My academic journey</p>
+<div class="grid">
+<div class="card"><span class="label">2026 – Present</span><h3>Bachelor of Technology (B.Tech)</h3><p><strong>Computer Science and Engineering</strong><br>Bansal Institute of Research and Technology, Bhopal, Madhya Pradesh</p><p class="small">Currently in First Year</p></div>
+<div class="card"><span class="label">Higher Secondary</span><h3>Class XII – Science (PCM)</h3><p>Aditya Birla Higher Secondary School</p><p class="small">MP Board · 75%</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2><p class="sub">Tools and abilities I am developing</p>
+<div class="skills">
+<span class="skill">C++ (Beginner)</span><span class="skill">Canva</span><span class="skill">Basic Video Editing</span><span class="skill">MS Excel</span><span class="skill">PowerPoint</span><span class="skill">Communication</span><span class="skill">Teamwork</span><span class="skill">Creative Thinking</span><span class="skill">Problem Solving (Learning)</span>
+</div>
+<p class="small" style="margin-top:14px">I am continuously practising and improving these skills.</p>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2><p class="sub">Ideas and learning projects</p>
+<div class="grid">
+<div class="card project"><span class="label">Portfolio · Web Development</span><h3>Personal Portfolio Website</h3><p>A responsive personal website that introduces my education, skills, achievements and learning journey. This project is designed to practise website structure, styling and mobile-friendly design.</p></div>
+<div class="card project"><span class="label">Business Concept · UI Idea</span><h3>Masala Mart – Digital Store Concept</h3><p>A concept for taking a family-style spices business online, with a simple brand identity and customer-friendly shopping experience. This is currently an idea/prototype concept.</p></div>
+<div class="card project"><span class="label">Programming · Beginner</span><h3>C++ Practice Programs</h3><p>Learning the fundamentals of C++ through beginner exercises and small logic-building programs. More completed programs will be added as I progress.</p></div>
+<div class="card project"><span class="label">Learning Roadmap</span><h3>Skills Development</h3><p>Working on programming basics, digital productivity tools, presentation skills and communication through regular learning and practice.</p></div>
+</div>
+</section>
+
+<section id="achievements">
+<h2 class="section-title">Achievements & Certifications</h2><p class="sub">Activities and participation</p>
+<div class="grid">
+<div class="card"><h3>Google Student Ambassador (GSA)</h3><p>Participated in a Google Student Ambassador-related campus activity/event and received a participation certificate.</p></div>
+<div class="card"><h3>National Engineering Day</h3><p>Participated in college activities organised for National Engineering Day, exploring creativity, technical ideas and teamwork.</p></div>
+<div class="card"><h3>NEC 2026 – E-Cell BGI</h3><p>Participating as a member of the NEC community and working on a personal portfolio website task.</p></div>
+<div class="card"><h3>Continuous Learning</h3><p>Building foundational knowledge in C++, computer science, communication and digital tools.</p></div>
+</div>
+<p class="small" style="margin-top:12px">Add certificate names, dates and certificate links here when available.</p>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Experience</h2><p class="sub">Campus involvement and learning experiences</p>
+<div class="timeline">
+<div class="card"><span class="label">College Activity</span><h3>Student Event Participation</h3><p>Contributed as a participant in campus events, developing confidence, collaboration and presentation skills.</p></div>
+<div class="card"><span class="label">Current</span><h3>Student & Aspiring Developer</h3><p>Focused on academic learning, beginner programming practice and building portfolio-ready projects.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2 class="section-title">Let's Connect</h2>
+<p class="sub">I am open to learning opportunities, student collaborations and beginner-friendly projects.</p>
+<p><strong>Email:</strong> <a href="mailto:khushburajak.pro193@gmail.com">khushburajak.pro193@gmail.com</a></p>
+<div class="actions" style="justify-content:center">
+<a class="btn" href="https://www.linkedin.com/in/khushbu-rajak-8593272a8/" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+<a class="btn secondary" href="https://github.com/Khushbu193" target="_blank" rel="noopener">GitHub Profile ↗</a>
+</div>
+<p class="small">Connect with me through email, LinkedIn or GitHub.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Khushbu Rajak · Designed with curiosity and a passion for learning.</div></footer>
+</body>
+</html>
